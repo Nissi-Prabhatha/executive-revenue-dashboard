@@ -1,0 +1,17 @@
+# Snowflake
+snowflake-connector-python==3.12.0
+snowflake-sqlalchemy==1.6.1
+
+# Data
+pandas==2.2.2
+numpy==1.26.4
+
+# Visualisation
+plotly==5.22.0
+
+# API / Utils
+python-dotenv==1.0.1
+
+# Testing
+pytest==8.3.2
+pytest-mock==3.14.0
